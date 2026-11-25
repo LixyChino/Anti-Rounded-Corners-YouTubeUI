@@ -138,6 +138,8 @@
       <a href="https://iconscout.com/icons/send" class="text-underline font-size-sm" target="_blank">送信</a> by <a href="https://iconscout.com/jp/contributors/google-inc/:assets" class="text-underline font-size-sm">Google Inc.</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>
       <p>ダウンロードアイコン</p>
       <a href="https://iconscout.com/icons/download" class="text-underline font-size-sm" target="_blank">ダウンロード</a> by <a href="https://iconscout.com/jp/contributors/parul/:assets" class="text-underline font-size-sm" target="_blank">Parul Gupta</a>
+	  <p>低評価の取得</p>
+	  <a href="https://returnyoutubedislike.com" class="text-underline font-size-sm" target="_blank">Return YouTube Dislike(API)</a>
 
 <p>以下は過去に使用していたアイコン(バージョンアップに伴い使用しなくなったアイコン)</p>
 		  <p>再生リストのアイコン</p>
