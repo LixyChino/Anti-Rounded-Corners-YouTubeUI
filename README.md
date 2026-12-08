@@ -1,4 +1,4 @@
-<h1>💭Anti_Rounded_Corners_YouTubeUIとは？</h1>
+<h1>💭Anti Rounded Corners YouTubeUIとは？</h1>
 <p>このカスタムCSSファイルは、2022年10月ごろから導入されてしまったYouTubeの角丸UIを以前のカクカクUI(YouTubeアプリのAPKのバージョンで言うと16.10辺り)に戻すカスタムCSSファイルです。</p>
 <p>このカスタムCSSファイルは、<a href=https://m.youtube.com>モバイルブラウザ版YouTube(m.youtube.com)</a>を対象に作成されています。<a href=https://www.youtube.com>PCブラウザ版YouTube(www.youtube.com)</a>や、アプリ版YouTubeでは使用することができないのでご注意ください。</p>
 <p>🛠開発/動作検証環境(故に動作確認済み環境)は以下の通りです。</p>
@@ -53,7 +53,7 @@
   </ol>
     <p>以上で導入は終了です。お疲れさまでした。</p>
 <h2>🎯あると便利なWebアプリ版</h2>
-	<p>Anti_Rounded_Corners_YouTubeUIにはWebアプリ版が用意されています。<br>Webアプリ版を使用すると、より一層アプリ版を使用しているような使い心地になります。</p>
+	<p>Anti Rounded Corners YouTubeUIにはWebアプリ版が用意されています。<br>Webアプリ版を使用すると、より一層アプリ版を使用しているような使い心地になります。</p>
  	<p>Webアプリ版は以下の手順を踏むことでインストールすることができます。</p>
  	<ol>
 		<li>まず、以下のリンク先に飛ぶ。<br><a href="https://lixychino.github.io/arcytui/">https://lixychino.github.io/arcytui/</a></li>
@@ -75,24 +75,24 @@
 				<img src="assets/arcytui_install_6.jpg" alt="Webアプリ" height=500px>
 		</ul>
 	</ol>
-<h2>🔄Anti_Rounded_Corners_YouTubeUIの自動更新について</h2>
+<h2>🔄Anti Rounded Corners YouTubeUIの自動更新について</h2>
   		<p>バージョン1.32からUserStyles.worldを用いた自動アップデートが利用可能となりました。</p>
 		<p>なお、対応しているのはメインのカスタムCSSファイルのみです。Tampermonkeyのスクリプトはこの方法ではアップデートできません。</p>
 		<p>Release内で公開されているZIPファイルから手動でインストールした場合は、この機能はご利用いただけません。</p>
 		<p>デフォルトでは、24時間に1回更新をチェックし、更新が存在した場合は自動的に更新されるという設定になっています。</p>
 		<p>更新間隔は、Stylusの管理画面→設定アイコン→「更新設定」から変更できます。</p>
-		<p>すぐに更新の有無を確認するには、Stylusの管理画面のスタイル一覧→「Anti_Rounded_Corners_YouTubeUI」の右側にある3つのアイコンのうち、一番右側の更新アイコン(環境によっては「更新をチェック」)を押してください。</p>
+		<p>すぐに更新の有無を確認するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」の右側にある3つのアイコンのうち、一番右側の更新アイコン(環境によっては「更新をチェック」)を押してください。</p>
 		<img src=assets/ytui_autoupdate_1.jpg width=500px>
-		<p>自動更新を無効化するには、Stylusの管理画面のスタイル一覧→「Anti_Rounded_Corners_YouTubeUI」→「スタイル設定」→「更新をチェック」のチェックを外してください。</p>
+		<p>自動更新を無効化するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」→「スタイル設定」→「更新をチェック」のチェックを外してください。</p>
 		<img src=assets/ytui_autoupdate_2.jpg width=500px>
   <h2>手動での更新方法(非推奨)</h2>
   	<p>古いバージョンを利用したい場合や、その他何らかの理由などで、ZIPファイル内のCSSファイルから直接導入/更新をする場合は、以下の方法をご利用ください。</p>
       <ol>
         <li>「Releases」から最新のファイルをダウンロードする。</li>
         <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
-        <li>解凍したら「uBlock」フォルダと「anti_rounded_corners_YouTubeUI_v1.x」というtxtファイルができます。</li>
-        <li>「anti_rounded_corners_YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
-        <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti_Rounded_Corners_YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
+        <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
+        <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
+        <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti Rounded Corners YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
         <li>「インポート」をタップします。</li>
 		<img src=assets/css_apply_1.jpg width=500px>
         <li>するとこのような入力画面が表示されます。ここに先ほどコピーしたCSSファイルの内容を貼り付けてください。</li>
@@ -105,7 +105,7 @@
       </ol>
 	  <h3>Tampermonkeyのスクリプト</h3>
    	  <p>各ReleasesのAssetsの中にある.jsファイルをタップすると、自動的にTampermonkeyが開きます。<br>更新するか聞かれるので「更新」を押してください。<br>これでスクリプトの更新は完了です。</p>
-  <h2>⚠Anti_Rounded_Corners_YouTubeUIの注意点</h2>
+  <h2>⚠Anti Rounded Corners YouTubeUIの注意点</h2>
   <ul>
     <li>通知バーはモバイルブラウザ版YouTubeの仕様上見ることが出来ません。</li>
     <li><s>全画面表示にするとブラウザを再起動するまでホームの下のタブが消えます。</s><br>Firefoxの更新で解決しました。</li>
@@ -154,8 +154,8 @@
   	<li>あらかじめFirefox BetaにStylusとuBlock OriginとTampermonkeyをインストールします。</li>
     <li>「Releases」から最新のファイルをダウンロードする。</li>
     <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
-    <li>解凍したら「uBlock」フォルダと「anti_rounded_corners_YouTubeUI_v1.x」というtxtファイルができます。</li>
-    <li>「anti_rounded_corners_YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
+    <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
+    <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
     <li>Firefox Betaを開いて、右上の点３つ→「アドオン」→「Stylus」→「管理」→「スタイルを新規作成」の順にタップする。(この段階でデスクトップサイトを有効化しておいてください。そうしないと「スタイルに追加」が上手く押せないんですよね)</li>
     <li>「インポート」をタップして、「Mozilla形式のコードを貼り付ける」というものが出たら、そこに先ほどコピーしたcssをペーストする。</li>
     <li>「スタイルに追加」をタップして、左上の「保存」をタップする。</li>
