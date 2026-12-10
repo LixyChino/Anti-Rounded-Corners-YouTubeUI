@@ -1,184 +1,388 @@
 <h1>💭Anti Rounded Corners YouTubeUIとは？</h1>
 <p>このカスタムCSSファイルは、2022年10月ごろから導入されてしまったYouTubeの角丸UIを以前のカクカクUI(YouTubeアプリのAPKのバージョンで言うと16.10辺り)に戻すカスタムCSSファイルです。</p>
-<p>このカスタムCSSファイルは、<a href=https://m.youtube.com>モバイルブラウザ版YouTube(m.youtube.com)</a>を対象に作成されています。<a href=https://www.youtube.com>PCブラウザ版YouTube(www.youtube.com)</a>や、アプリ版YouTubeでは使用することができないのでご注意ください。</p>
+<p>このカスタムCSSファイルは、<a href=https://m.youtube.com>モバイルブラウザ版YouTube(m.youtube.com)</a>を対象に作成されています。<a
+        href=https://www.youtube.com>PCブラウザ版YouTube(www.youtube.com)</a>や、アプリ版YouTubeでは使用することができないのでご注意ください。</p>
 <p>🛠開発/動作検証環境(故に動作確認済み環境)は以下の通りです。</p>
 <ul>
-  <li>ブラウザ(開発):Firefox Developer Edition 149.0b10</li>
-<li>ブラウザ(デバッグ):Firefox Nightly 140.0a1</li>
-  <li>拡張機能：Stylus(カスタムCSSを読みこむのに必要)、Tampermonkey(JavaScriptで作られたスクリプトを動作させるのに必要)</li>
-  <li>スマホ：Galaxy S22</li>
+    <li>ブラウザ(開発):Firefox Developer Edition 163.0b2(基本的には最新版)</li>
+    <li>ブラウザ(デバッグ):Firefox Nightly 140.0a1(StylusとTampermonkeyが入る環境ならどのブラウザでも動くと思います)</li>
+    <li>拡張機能：Stylus(カスタムCSSを読みこむのに必要)、Tampermonkey(JavaScriptで作られたスクリプトを動作させるのに必要)</li>
+    <li>スマホ：Galaxy S22</li>
 </ul>
 <p>以前使用していた拡張機能</p>
 <ul>
-  <li>Stylebot(バージョン1.4まで使用されていました。カスタムCSSを動かす為の拡張機能です。現在はStylusに置き換えられています。)</li>
-  <li>uBlock Origin(バージョン1.19まで使用していました。要素のブロック用です。現在は要素ブロックをカスタムCSSに混ぜ混んだ(display:none;を使用)為廃止されました。)</li>
+    <li>Stylebot(バージョン1.4まで使用されていました。カスタムCSSを動かす為の拡張機能です。現在はStylusに置き換えられています。)</li>
+    <li>uBlock Origin(バージョン1.19まで使用していました。要素のブロック用です。現在は要素ブロックをカスタムCSSに混ぜ混んだ(display:none;を使用)為廃止されました。)</li>
 </ul>
 <h2>✨機能紹介</h2>
-  <h3>🔳YouTubeの角丸UIを抹消！！</h3>
-    <p>このCSSを適用すると、モダンな角丸UIを以前のカクカクしたUIに戻すことが出来ます！！</p>
-    <small><small><p>※バージョン16.10のYouTubeアプリ辺りをイメージして作成しています。</p></small></small>
-    <img src=assets/ytui_back_demo1.png alt="適用前後比較" width=500px>
-  <h3>👍高評価ボタンや低評価ボタンを以前のスタイルに近い状態に！！</h3>
-    <p>高評価ボタンや低評価ボタンが以前の大きくて押しやすいボタンになります！！</p>
-    <small><small><p>※v1.5から実装しています。</p></small></small>
-    <img src=assets/ytui_back_demo4.png alt="ボタン" width=500px>
-  <h3>📺チャンネル登録者数の表記が現行の簡略化されすぎた表記から以前のある程度の簡略化まで変更</h3>
-    <p>現行の表記は数字(チャンネルによっては万などの表記もある)のみですが、このCSSを適用すると以前の「チャンネル登録者数○○人」という表記が復活します！！</p>
-    <img src=assets/ytui_back_demo2.png alt="登録者数" width=500px>
-    <small><small><p>※登録者数が1万人以上のチャンネルにおいて、登録者数自体が1人単位で見えるようになるものではありません。</p></small></small>
-    <small><small><p>※v1.3から実装しています。</p></small></small>
-  <h3>⚡概要欄に素早くアクセス！！</h3>
-    <p>タイトルをタップした後さらにもう1回タップしなきゃいけないのは意味不明！！ということでタイトルをタップしたらその時点で概要欄がすべて見えるように改良しました！！</p>
-    <img src=assets/ytui_back_demo3.png alt="概要欄" width=500px>
-    <small><small><p>※v1.5から実装しています。</p></small></small>
-<h2>📲導入方法</h2>
-  <ol start="0">
-	<li>あらかじめFirefox BetaまたはFirefox Nightlyに<a href="https://addons.mozilla.org/ja/firefox/addon/styl-us/">Stylus</a>と<a href="https://addons.mozilla.org/ja/firefox/addon/tampermonkey/">Tampermonkey</a>をインストールします。<br>また、YouTubeアプリの「対応するリンクを開く」設定を無効化してください。</li>
-	<li><a href="https://userstyles.world/style/21139/anti-rounded-corners-youtubeui">こちら</a>からUserStyles.worldのAryYTUIのページに飛ぶ。</li>
-			<li>リンク先に飛ぶとこのようなページが表示されます。</li>
-      				<img src="assets/ytui_update1.png" alt="更新" width=500px>
-    			<li>右下の「Install」をクリックします。</li>
-				<img src="assets/ytui_update2.png" alt="更新" width=500px>
-			<li>クリックするとこのようにStylusが起動します。</li>
-				<img src="assets/ytui_update3.png" alt="更新" width=500px>
-    			<li>左上の「インストール」をクリックします。</li>
-				<img src="assets/ytui_update4.png" alt="更新" width=500px>
-			<p>「スタイルがインストー­ルされています」と表示されれば完了です。お疲れさまでした。</p>
-  				<img src="assets/ytui_update5.png" alt="更新" width=500px>
-    <li>「<a href="https://github.com/LixyChino/Anti-Rounded-Corners-YouTubeUI/releases">Releases</a>」から最新のリリースを確認する。</li>
-	<li>最新のリリースの「Assets」の中にある「ArcYTUI_○-0.x.user.js」をすべてTampermonkeyにインストールする。</li>
-    <li><a href=https://greasyfork.org/en/scripts/436115-return-youtube-dislike/code>こちらのリンク</a>からReturn YouTube Dislike(Tampermonkey版)のインストール画面へ行く。</li>
-    <li>「Install this sctipt」をタップする。</li>
+<h3>🔳YouTubeの角丸UIを抹消！！</h3>
+<p>このCSSを適用すると、モダンな角丸UIを以前のカクカクしたUIに戻すことが出来ます！！</p>
+<small><small>
+        <p>※バージョン16.10のYouTubeアプリ辺りをイメージして作成しています。</p>
+    </small></small>
+<img src=assets/ytui_back_demo1.png alt="適用前後比較" width=500px>
+<h3>👍高評価ボタンや低評価ボタンを以前のスタイルに近い状態に！！</h3>
+<p>高評価ボタンや低評価ボタンが以前の大きくて押しやすいボタンになります！！</p>
+<small><small>
+        <p>※v1.5から実装しています。</p>
+    </small></small>
+<img src=assets/ytui_back_demo4.png alt="ボタン" width=500px>
+<h3>📺チャンネル登録者数の表記が現行の簡略化されすぎた表記から以前のある程度の簡略化まで変更</h3>
+<p>現行の表記は数字(チャンネルによっては万などの表記もある)のみですが、このCSSを適用すると以前の「チャンネル登録者数○○人」という表記が復活します！！</p>
+<img src=assets/ytui_back_demo2.png alt="登録者数" width=500px>
+<small><small>
+        <p>※登録者数が1万人以上のチャンネルにおいて、登録者数自体が1人単位で見えるようになるものではありません。</p>
+    </small></small>
+<small><small>
+        <p>※v1.3から実装しています。</p>
+    </small></small>
+<h3>⚡概要欄に素早くアクセス！！</h3>
+<p>タイトルをタップした後さらにもう1回タップしなきゃいけないのは意味不明！！ということでタイトルをタップしたらその時点で概要欄がすべて見えるように改良しました！！</p>
+<img src=assets/ytui_back_demo3.png alt="概要欄" width=500px>
+<small><small>
+        <p>※v1.5から実装しています。</p>
+    </small></small>
+<h2>📲導入方法(v1.57～)</h2>
+<ol start="0">
+    <li>あらかじめFirefox BetaまたはFirefox Nightlyに<a href="https://addons.mozilla.org/ja/firefox/addon/styl-us/">Stylus</a>と<a
+            href="https://addons.mozilla.org/ja/firefox/addon/tampermonkey/">Tampermonkey</a>をインストールします。<br>また、YouTubeアプリの「対応するリンクを開く」設定を無効化してください。
+    </li>
+    <li><a
+            href="https://userstyles.world/style/21139/anti-rounded-corners-youtubeui">こちら</a>からUserStyles.worldのAryYTUIのページに飛ぶ。
+    </li>
+    <li>リンク先に飛ぶとこのようなページが表示されます。</li>
+    <img src="assets/ytui_update1_v1.1.png" alt="更新" width=500px>
+    <li>右下の「Install」をクリックします。</li>
+    <img src="assets/ytui_update2.png" alt="更新" width=500px>
+    <li>クリックするとこのようにStylusが起動します。</li>
+    <img src="assets/ytui_update3.png" alt="更新" width=500px>
+    <li>左上の「インストール」をクリックします。</li>
+    <img src="assets/ytui_update4.png" alt="更新" width=500px>
+    <p>「スタイルがインストー­ルされています」と表示されれば完了です。お疲れさまでした。</p>
+    <img src="assets/ytui_update5.png" alt="更新" width=500px>
+    <li>「<a href="https://github.com/LixyChino/Anti-Rounded-Corners-YouTubeUI/releases">Releases</a>」から最新のリリースを確認する。
+    </li>
+    <li>最新のリリースの「Assets」の中にある「ArcYTUI.Loader-x.x.user.js」をTampermonkeyにインストールする。</li>
     <li>「インストール」をタップする。</li>
-  </ol>
-    <p>以上で導入は終了です。お疲れさまでした。</p>
+</ol>
+<p>以上で導入は終了です。お疲れさまでした。</p>
 <h2>🎯あると便利なWebアプリ版</h2>
-	<p>Anti Rounded Corners YouTubeUIにはWebアプリ版が用意されています。<br>Webアプリ版を使用すると、より一層アプリ版を使用しているような使い心地になります。</p>
- 	<p>Webアプリ版は以下の手順を踏むことでインストールすることができます。</p>
- 	<ol>
-		<li>まず、以下のリンク先に飛ぶ。<br><a href="https://lixychino.github.io/arcytui/">https://lixychino.github.io/arcytui/</a></li>
-		<li>YouTubeアプリの起動画面風の画面が表示されるので、右下の点3つのアイコンをタップする。</li>
-			<img src="assets/arcytui_install_1.jpg" alt="Webアプリ" height=500px>
-		<li>少し下にスライドして、「ホーム画面に追加」(または「ホーム画面にアプリを追加」)をタップする。</li>
-			<img src="assets/arcytui_install_2.jpg" alt="Webアプリ" height=500px>
-		<li>(Galaxyの場合)「ホーム画面に追加しますか？」というポップアップが表示されたらホーム画面の好きな場所にアイコンを追加する。</li>
-			<img src="assets/arcytui_install_3.jpg" alt="Webアプリ" height=500px>
- 	<p>これでWebアプリ版のインストールは完了です。お疲れさまでした。</p>
- 	<p>起動してみるとこのような画面が表示されます。</p>
-		<img src="assets/arcytui_install_4.jpg" alt="Webアプリ" height=500px>
-  	<p>3秒経過後、自動的にYouTubeへリダイレクトされます。</p>
-		<img src="assets/arcytui_install_5.jpg" alt="Webアプリ" height=500px>
-  	<h3>注意点</h3>
-   		<ul>
-   			<li>手順2～3は<span sytle="color:red;">3秒以内</span>に行ってください。<br>(正確にはYouTubeにリダイレクトされる前)</li>
-			<li>手順4で、以下のような画面が表示されたときは失敗です。もう一度手順1からやり直してください。</li>
-				<img src="assets/arcytui_install_6.jpg" alt="Webアプリ" height=500px>
-		</ul>
-	</ol>
+<p>Anti Rounded Corners YouTubeUIにはWebアプリ版が用意されています。<br>Webアプリ版を使用すると、より一層アプリ版を使用しているような使い心地になります。</p>
+<p>Webアプリ版は以下の手順を踏むことでインストールすることができます。</p>
+<ol>
+    <li>まず、以下のリンク先に飛ぶ。<br><a href="https://lixychino.github.io/arcytui/">https://lixychino.github.io/arcytui/</a></li>
+    <li>YouTubeアプリの起動画面風の画面が表示されるので、右下の点3つのアイコンをタップする。</li>
+    <img src="assets/arcytui_install_1.jpg" alt="Webアプリ" height=500px>
+    <li>少し下にスライドして、「ホーム画面に追加」(または「ホーム画面にアプリを追加」)をタップする。</li>
+    <img src="assets/arcytui_install_2.jpg" alt="Webアプリ" height=500px>
+    <li>(Galaxyの場合)「ホーム画面に追加しますか？」というポップアップが表示されたらホーム画面の好きな場所にアイコンを追加する。</li>
+    <img src="assets/arcytui_install_3.jpg" alt="Webアプリ" height=500px>
+    <p>これでWebアプリ版のインストールは完了です。お疲れさまでした。</p>
+    <p>起動してみるとこのような画面が表示されます。</p>
+    <img src="assets/arcytui_install_4.jpg" alt="Webアプリ" height=500px>
+    <p>3秒経過後、自動的にYouTubeへリダイレクトされます。</p>
+    <img src="assets/arcytui_install_5.jpg" alt="Webアプリ" height=500px>
+    <h3>注意点</h3>
+    <ul>
+        <li>手順2～3は<span sytle="color:red;">3秒以内</span>に行ってください。<br>(正確にはYouTubeにリダイレクトされる前)</li>
+        <li>手順4で、以下のような画面が表示されたときは失敗です。もう一度手順1からやり直してください。</li>
+        <img src="assets/arcytui_install_6.jpg" alt="Webアプリ" height=500px>
+    </ul>
+</ol>
 <h2>🔄Anti Rounded Corners YouTubeUIの自動更新について</h2>
-  		<p>バージョン1.32からUserStyles.worldを用いた自動アップデートが利用可能となりました。</p>
-		<p>なお、対応しているのはメインのカスタムCSSファイルのみです。Tampermonkeyのスクリプトはこの方法ではアップデートできません。</p>
-		<p>Release内で公開されているZIPファイルから手動でインストールした場合は、この機能はご利用いただけません。</p>
-		<p>デフォルトでは、24時間に1回更新をチェックし、更新が存在した場合は自動的に更新されるという設定になっています。</p>
-		<p>更新間隔は、Stylusの管理画面→設定アイコン→「更新設定」から変更できます。</p>
-		<p>すぐに更新の有無を確認するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」の右側にある3つのアイコンのうち、一番右側の更新アイコン(環境によっては「更新をチェック」)を押してください。</p>
-		<img src=assets/ytui_autoupdate_1.jpg width=500px>
-		<p>自動更新を無効化するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」→「スタイル設定」→「更新をチェック」のチェックを外してください。</p>
-		<img src=assets/ytui_autoupdate_2.jpg width=500px>
-  <h2>手動での更新方法(非推奨)</h2>
-  	<p>古いバージョンを利用したい場合や、その他何らかの理由などで、ZIPファイル内のCSSファイルから直接導入/更新をする場合は、以下の方法をご利用ください。</p>
-      <ol>
-        <li>「Releases」から最新のファイルをダウンロードする。</li>
-        <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
-        <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
-        <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
-        <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti Rounded Corners YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
-        <li>「インポート」をタップします。</li>
-		<img src=assets/css_apply_1.jpg width=500px>
-        <li>するとこのような入力画面が表示されます。ここに先ほどコピーしたCSSファイルの内容を貼り付けてください。</li>
-	      	<img src=assets/css_apply_2.jpg width=500px>
-        <li>完了したら「スタイルを上書き」をタップしてください。</li>
-	      	<img src=assets/css_apply_3.jpg width=500px>
-        <li>最後に「保存」をタップして完了です！！</li>
-		<img src=assets/css_apply_4.jpg width=500px>
-		<li>新規導入の場合は、「導入方法」の8番以降の手順も行ってください。</li>
-      </ol>
-	  <h3>Tampermonkeyのスクリプト</h3>
-   	  <p>各ReleasesのAssetsの中にある.jsファイルをタップすると、自動的にTampermonkeyが開きます。<br>更新するか聞かれるので「更新」を押してください。<br>これでスクリプトの更新は完了です。</p>
-  <h2>⚠Anti Rounded Corners YouTubeUIの注意点</h2>
-  <ul>
+<p>バージョン1.32からUserStyles.worldを用いた自動アップデートが利用可能となりました。</p>
+<p>
+    <s>なお、対応しているのはメインのカスタムCSSファイルのみです。Tampermonkeyのスクリプトはこの方法ではアップデートできません。</s><br>
+    2026年11月26日に導入されたArcYTUI Loaderの実装によりTampermonkeyのスクリプトの自動更新にも対応しました。
+</p>
+<p>Release内で公開されているZIPファイルから手動でインストールした場合は、この機能はご利用いただけません。</p>
+<p>スクリプトの場合、Assets内の「ArcYTUI_○-0.x.user.js」から個別にインストールした際は自動更新することができません。</p>
+<p>デフォルトでは、24時間に1回更新をチェックし、更新が存在した場合は自動的に更新されるという設定になっています。</p>
+<p>更新間隔は、Stylusの管理画面→設定アイコン→「更新設定」から変更できます。</p>
+<p>すぐに更新の有無を確認するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners
+    YouTubeUI」の右側にある3つのアイコンのうち、一番右側の更新アイコン(環境によっては「更新をチェック」)を押してください。</p>
+<img src=assets/ytui_autoupdate_1.jpg width=500px>
+<p>自動更新を無効化するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」→「スタイル設定」→「更新をチェック」のチェックを外してください。</p>
+<img src=assets/ytui_autoupdate_2.jpg width=500px>
+<h2>手動での更新方法(非推奨)</h2>
+<p>古いバージョンを利用したい場合や、その他何らかの理由などで、ZIPファイル内のCSSファイルから直接導入/更新をする場合は、以下の方法をご利用ください。</p>
+<ol>
+    <li>「Releases」から最新のファイルをダウンロードする。</li>
+    <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
+    <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
+    <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
+    <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti Rounded Corners
+        YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
+    <li>「インポート」をタップします。</li>
+    <img src=assets/css_apply_1.jpg width=500px>
+    <li>するとこのような入力画面が表示されます。ここに先ほどコピーしたCSSファイルの内容を貼り付けてください。</li>
+    <img src=assets/css_apply_2.jpg width=500px>
+    <li>完了したら「スタイルを上書き」をタップしてください。</li>
+    <img src=assets/css_apply_3.jpg width=500px>
+    <li>最後に「保存」をタップして完了です！！</li>
+    <img src=assets/css_apply_4.jpg width=500px>
+    <li>新規導入の場合は、「導入方法」の8番以降の手順も行ってください。</li>
+</ol>
+<h3>Tampermonkeyのスクリプト</h3>
+<p>各ReleasesのAssetsの中にある.jsファイルをタップすると、自動的にTampermonkeyが開きます。<br>更新するか聞かれるので「更新」を押してください。<br>これでスクリプトの更新は完了です。</p>
+<h2>⚠Anti Rounded Corners YouTubeUIの注意点</h2>
+<ul>
     <li>通知バーはモバイルブラウザ版YouTubeの仕様上見ることが出来ません。</li>
     <li><s>全画面表示にするとブラウザを再起動するまでホームの下のタブが消えます。</s><br>Firefoxの更新で解決しました。</li>
-    <li><s>事前にアンビエントモード(シネマティックライティング)をオフにしておく必要があります。(遅くてもカスタムCSSを適用する前までには)</s><br>v1.28でカスタムCSSの追加によりアンビエントモードを有効化したままでもアンビエントモードを無効化できるようになりました。<br>ですが、たまに動作しないこともあるので事前に無効化することを推奨します。</li>
-   <li>素人が自分用に作ったものなのでバグ多めです。たまに修正しますが、完全に直せるわけではないのでご了承ください。</li>
+    <li><s>事前にアンビエントモード(シネマティックライティング)をオフにしておく必要があります。(遅くてもカスタムCSSを適用する前までには)</s><br>v1.28でカスタムCSSの追加によりアンビエントモードを有効化したままでもアンビエントモードを無効化できるようになりました。<br>ですが、たまに動作しないこともあるので事前に無効化することを推奨します。
+    </li>
+    <li>素人が自分用に作ったものなのでバグ多めです。たまに修正しますが、完全に直せるわけではないのでご了承ください。</li>
     <li>まともな仕上がりになっているのはv1.5以降です。それ以前は実質ベータ版だとお考え下さい(v0.xとかじゃないけど)。</li>
     <li>現時点ではダークモード以外には対応していません。ライトモードを使用している方ごめんなさい。</li>
     <li><s>仕様上、2本以上の広告が流れる際の「1/2」などの表示には対応していません。ご了承ください。</s><br>YouTube側の仕様変更により表示されるようになりました。</li>
     <li>このカスタムCSSは日本語版向けに制作されています。他の言語には対応していません。ごめんなさい。This CSS file is only available in Japanese.</li>
     <li>低評価の表示にはAnarios & JRWR様が制作した「Return YouTube Dislike」(Tampermonkey版)を使用しています。</li>
     <li>もしかしたら環境によっては動かないかもしれません。ゆるして</li>
-	<li>一部のスクリプトにinnerHTMLを使用しているため、innerHTMLの実行がブロックされる環境では一部機能が動かない可能性があります。</li>
-  </ul><br>
-	<h2>©クレジット表記</h2>
-    <p>このCSSの一部にはクリエイティブコモンズやその他クレジット表記が必要なコンテンツが含まれています。<br>それらの表記を追加しています。</p>
-    	  <p>履歴アイコン</p>
-	  <a href="https://iconscout.com/icons/history" class="text-underline font-size-sm" target="_blank">History</a> by <a href="https://iconscout.com/contributors/icon-stockes" class="text-underline font-size-sm" target="_blank">Stockes Design</a>
-	  <p>再生リストへ保存のアイコン</p>
-	  <a href="https://iconscout.com/icons/library-add" class="text-underline font-size-sm" target="_blank">library add</a> by <a href="https://iconscout.com/contributors/graphic-room" class="text-underline font-size-sm" target="_blank">Venus</a>
-	  <p>再生リストのアイコン</p>
-	  <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" fill="none" viewBox="0 0 128 128" id="library-add"><path stroke="#000" stroke-width="8" d="M72 79L72 35M50 57L94 57"></path><rect width="79" height="79" x="32" y="17" stroke="#000" stroke-width="8"></rect><path stroke="#000" stroke-width="8" d="M17 32V111H96"></path></svg>
-	  <a href="https://iconscout.com/icons/add-playlist" class="text-underline font-size-sm" target="_blank">add playlist</a> by <a href="https://iconscout.com/contributors/google-inc" class="text-underline font-size-sm">Google Inc.</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>
-	  <br>
-	  <p>チェックマーク</p>
-	  <a href="https://iconscout.com/icons/check" class="text-underline font-size-sm" target="_blank">check</a> by <a href="https://iconscout.com/contributors/google-inc" class="text-underline font-size-sm">Google Inc.</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>
-      <p>ユーザーアイコン</p>
-	<p>詳細を表示するときの下アイコン</p>
-      <a href="https://iconscout.com/icons/down" class="text-underline font-size-sm" target="_blank">下</a> by <a href="https://iconscout.com/jp/contributors/lucia-gonzalez/:asset" class="text-underline font-size-sm" target="_blank">Lucía González</a>
-      <p>送信アイコン</p>
-      <a href="https://iconscout.com/icons/send" class="text-underline font-size-sm" target="_blank">送信</a> by <a href="https://iconscout.com/jp/contributors/google-inc/:assets" class="text-underline font-size-sm">Google Inc.</a> on <a href="https://iconscout.com" class="text-underline font-size-sm">IconScout</a>
-      <p>ダウンロードアイコン</p>
-      <a href="https://iconscout.com/icons/download" class="text-underline font-size-sm" target="_blank">ダウンロード</a> by <a href="https://iconscout.com/jp/contributors/parul/:assets" class="text-underline font-size-sm" target="_blank">Parul Gupta</a>
-	  <p>低評価の取得</p>
-	  <a href="https://returnyoutubedislike.com" class="text-underline font-size-sm" target="_blank">Return YouTube Dislike(API)</a>
+    <li>一部のスクリプトにinnerHTMLを使用しているため、innerHTMLの実行がブロックされる環境では一部機能が動かない可能性があります。</li>
+    <li>iOS環境ではStylusに該当する拡張機能が存在しない(@-moz-documentと個別のURL設定に対応したカスタムCSS管理ができるものがない)ため動かないと思います。<br>
+        2026年12月現在、iOS環境への対応を目標にアプリ版の開発も進めています。お楽しみに</li>
+</ul><br>
+<h2>©クレジット表記</h2>
+<p>このCSSの一部にはクリエイティブコモンズやその他クレジット表記が必要なコンテンツが含まれています。<br>それらの表記を追加しています。</p>
+<h3>使用API</h3>
+<table>
+    <thead>
+        <th>用途</th>
+        <th>API名</th>
+        <th>作者</th>
+        <th>配布元</th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <p>低評価数の取得</p>
+            </td>
+            <td>
+                <a href="https://returnyoutubedislike.com" class="text-underline font-size-sm" target="_blank">Return YouTube Dislike(API)</a>
+            </td>
+            <td>
+                Anarios & JRWR
+            </td>
+            <td>
+                <a href="https://www.returnyoutubedislike.com/" target="_blank" rel="noopener noreferrer">Return YouTube Dislike</a>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-<p>以下は過去に使用していたアイコン(バージョンアップに伴い使用しなくなったアイコン)</p>
-		  <p>再生リストのアイコン</p>
-		  <a href="https://commons.wikimedia.org/wiki/File:Ic_library_add_48px.svg">Google Inc.</a>, <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0, via Wikimedia Commons</a>
-        	  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" id="add-playlist"><path d="M13 10H3c-.55 0-1 .45-1 1s.45 1 1 1h10c.55 0 1-.45 1-1s-.45-1-1-1zm0-4H3c-.55 0-1 .45-1 1s.45 1 1 1h10c.55 0 1-.45 1-1s-.45-1-1-1zm5 8v-3c0-.55-.45-1-1-1s-1 .45-1 1v3h-3c-.55 0-1 .45-1 1s.45 1 1 1h3v3c0 .55.45 1 1 1s1-.45 1-1v-3h3c.55 0 1-.45 1-1s-.45-1-1-1h-3zM3 16h6c.55 0 1-.45 1-1s-.45-1-1-1H3c-.55 0-1 .45-1 1s.45 1 1 1z"></path></svg>
-		  <p>履歴アイコン</p><br>
-    		  <a href="https://commons.wikimedia.org/wiki/File:History_(CoreUI_Icons_v1.0.0).svg">CoreUI</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0, via Wikimedia Commons</a>
-    		<a href="https://iconscout.com/icons/user" class="text-underline font-size-sm" target="_blank">User</a> by <a href="https://iconscout.com/jp/contributors/dalpattapaniya/:asset" class="text-underline font-size-sm" target="_blank">Dalpat Prajapati</a>
-<h2>バージョン1.19以前の導入方法</h2>
-  <p>バージョン1.20以降では要素のブロックに「display:none;」を使用していますが、バージョン1.19以前の場合uBlock Originを使用して要素をブロックしていました。<br>その為最新バージョンのインストール工程に加えてuBlock Originのセットアップ工程も必要です。</p>
-  <ol start="0">
-  	<li>あらかじめFirefox BetaにStylusとuBlock OriginとTampermonkeyをインストールします。</li>
-    <li>「Releases」から最新のファイルをダウンロードする。</li>
-    <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
-    <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
-    <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
-    <li>Firefox Betaを開いて、右上の点３つ→「アドオン」→「Stylus」→「管理」→「スタイルを新規作成」の順にタップする。(この段階でデスクトップサイトを有効化しておいてください。そうしないと「スタイルに追加」が上手く押せないんですよね)</li>
-    <li>「インポート」をタップして、「Mozilla形式のコードを貼り付ける」というものが出たら、そこに先ほどコピーしたcssをペーストする。</li>
-    <li>「スタイルに追加」をタップして、左上の「保存」をタップする。</li>
-    <li>右上の点３つ→「アドオン」→「uBlock Origin」→「ダッシュボードを開く」をタップ</li>
-    <li>上の「マイフィルター」をタップする。</li>
-    <li><img src=assets/ublock_demo_1.jpg alt="インポート" width=50px>このアイコンをタップする。</li>
-    <li>「ublock_arcytui_v1.x」という名前のtxtファイルを選択する。</li>
-    <li>マイルールが追加されたのを確認したら左上のチェックボタンをタップする。</li>
-    <li><a href=https://greasyfork.org/en/scripts/436115-return-youtube-dislike/code>こちらのリンク</a>からReturn YouTube Dislike(Tampermonkey版)のインストール画面へ行く。</li>
-    <li>「Install this sctipt」をタップする。</li>
-    <li>「インストール」をタップする。</li>
-  </ol>
+<h3>アイコン類</h3>
+<table>
+    <thead>
+        <tr>
+            <th>用途</th>
+            <th>アイコン名</th>
+            <th>作者</th>
+            <th>配布元</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>履歴アイコン</td>
+            <td>
+                <a href="https://iconscout.com/icons/history" target="_blank" rel="noopener noreferrer">History</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/contributors/icon-stockes" target="_blank"
+                    rel="noopener noreferrer">Stockes Design</a>
+            </td>
+            <td><a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a></td>
+        </tr>
+        <tr>
+            <td>再生リストへ保存のアイコン(v1.28～)</td>
+            <td>
+                <a href="https://iconscout.com/icons/library-add" target="_blank" rel="noopener noreferrer">library
+                    add</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/contributors/graphic-room" target="_blank"
+                    rel="noopener noreferrer">Venus</a>
+            </td>
+            <td><a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a></td>
+        </tr>
+        <tr>
+            <td>チェックマーク</td>
+            <td>
+                <a href="https://iconscout.com/icons/check" target="_blank" rel="noopener noreferrer">check</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/contributors/google-inc" target="_blank" rel="noopener noreferrer">Google
+                    Inc.</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a>
+            </td>
+        </tr>
+        <tr>
+            <td>詳細を表示するときの下アイコン</td>
+            <td>
+                <a href="https://iconscout.com/icons/down" target="_blank" rel="noopener noreferrer">下</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/jp/contributors/lucia-gonzalez/:asset" target="_blank"
+                    rel="noopener noreferrer">Lucía González</a>
+            </td>
+            <td><a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a></td>
+        </tr>
+        <tr>
+            <td>送信アイコン</td>
+            <td>
+                <a href="https://iconscout.com/icons/send" target="_blank" rel="noopener noreferrer">送信</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/jp/contributors/google-inc/:assets" target="_blank"
+                    rel="noopener noreferrer">Google Inc.</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a>
+            </td>
+        </tr>
+        <tr>
+            <td>ダウンロードアイコン</td>
+            <td>
+                <a href="https://iconscout.com/icons/download" target="_blank" rel="noopener noreferrer">ダウンロード</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/jp/contributors/parul/:assets" target="_blank"
+                    rel="noopener noreferrer">Parul Gupta</a>
+            </td>
+            <td><a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a></td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>過去に使用していたアイコン(バージョンアップに伴い使用しなくなったアイコン)</h3>
+<table>
+    <thead>
+        <tr>
+            <th>用途</th>
+            <th>アイコン名</th>
+            <th>作者</th>
+            <th>配布元</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>再生リストのアイコン(不明)</td>
+            <td>Library Add</td>
+            <td><a href="https://commons.wikimedia.org/wiki/File:Ic_library_add_48px.svg" target="_blank">Google
+                    Inc.</a></td>
+            <td><a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License 2.0</a></td>
+        </tr>
+        <tr>
+            <td>履歴アイコン(不明)</td>
+            <td>History (CoreUI Icons v1.0.0)</td>
+            <td><a href="https://commons.wikimedia.org/wiki/File:History_(CoreUI_Icons_v1.0.0).svg"
+                    target="_blank">CoreUI</a></td>
+            <td><a href="https://creativecommons.org/licenses/by/4.0" target="_blank">CC BY 4.0</a></td>
+        </tr>
+        <tr>
+            <td>ユーザーアイコン(v1.25～v1.37)</td>
+            <td><a href="https://iconscout.com/icons/user" target="_blank" rel="noopener noreferrer">User</a></td>
+            <td><a href="https://iconscout.com/jp/contributors/dalpattapaniya/:assets" target="_blank">Dalpat
+                    Prajapati</a></td>
+            <td><a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a></td>
+        </tr>
+        <tr>
+            <td>再生リストのアイコン(v1.16～v1.27)</td>
+            <td>
+                <a href="https://iconscout.com/icons/add-playlist" target="_blank" rel="noopener noreferrer">add
+                    playlist</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com/contributors/google-inc" target="_blank" rel="noopener noreferrer">Google
+                    Inc.</a>
+            </td>
+            <td>
+                <a href="https://iconscout.com" target="_blank" rel="noopener noreferrer">IconScout</a>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>以下旧バージョン向けの説明</h3>
+<details>
+    <summary>
+        <b>📲導入方法(v1.32～v1.56)</b>
+    </summary>
+    <ol start="0">
+        <li>あらかじめFirefox BetaまたはFirefox Nightlyに<a
+                href="https://addons.mozilla.org/ja/firefox/addon/styl-us/">Stylus</a>と<a
+                href="https://addons.mozilla.org/ja/firefox/addon/tampermonkey/">Tampermonkey</a>をインストールします。<br>また、YouTubeアプリの「対応するリンクを開く」設定を無効化してください。
+        </li>
+        <li><a
+                href="https://userstyles.world/style/21139/anti-rounded-corners-youtubeui">こちら</a>からUserStyles.worldのAryYTUIのページに飛ぶ。
+        </li>
+        <li>リンク先に飛ぶとこのようなページが表示されます。</li>
+        <img src="assets/ytui_update1.png" alt="更新" width=500px>
+        <li>右下の「Install」をクリックします。</li>
+        <img src="assets/ytui_update2.png" alt="更新" width=500px>
+        <li>クリックするとこのようにStylusが起動します。</li>
+        <img src="assets/ytui_update3.png" alt="更新" width=500px>
+        <li>左上の「インストール」をクリックします。</li>
+        <img src="assets/ytui_update4.png" alt="更新" width=500px>
+        <p>「スタイルがインストー­ルされています」と表示されれば完了です。お疲れさまでした。</p>
+        <img src="assets/ytui_update5.png" alt="更新" width=500px>
+        <li>「<a href="https://github.com/LixyChino/Anti-Rounded-Corners-YouTubeUI/releases">Releases</a>」から最新のリリースを確認する。
+        </li>
+        <li>最新のリリースの「Assets」の中にある「ArcYTUI_○-0.x.user.js」をすべてTampermonkeyにインストールする。</li>
+        <li><a href=https://greasyfork.org/en/scripts/436115-return-youtube-dislike/code>こちらのリンク</a>からReturn YouTube
+            Dislike(Tampermonkey版)のインストール画面へ行く。</li>
+        <li>「Install this sctipt」をタップする。</li>
+        <li>「インストール」をタップする。</li>
+    </ol>
     <p>以上で導入は終了です。お疲れさまでした。</p>
-<h2>uBlock Originを使用しているバージョンの注意点</h2>
-  <ul>
-    <li>uBlock Originの「フィルターリスト」の以下の項目(主に広告ブロッカー)は必ず無効にしてください。 </li>
-    <li>uBlock filters - Ads</li>
-    <li>AdGuard - Ads</li>
-    <li>AdGuard - Mobile Ads</li>
-    <li>EasyList</li>
-    <li>AdGuard Tracking Protection</li>
-    <li>AdGuard URL Tracking Protection</li>
-    <li>Peter Lowe's Ad and tracking server list</li>
-    <li>jp: AdGuard Japanese</li>
-    <p>これら以外にも広告ブロッカーだと思うものは無効にしておくことを推奨します。なぜなら、YouTubeは広告ブロッカーを使用していると再生をブロックしてくるからです。(モバイルブラウザ版はやったことないのでわからないけど少なくともPCブラウザ版では摘発されました)</p>
-  </ul>
+</details>
+
+<details>
+    <summary>
+        <b>バージョン1.19以前の導入方法</b>
+    </summary>
+    <p>バージョン1.20以降では要素のブロックに「display:none;」を使用していますが、バージョン1.19以前の場合uBlock
+        Originを使用して要素をブロックしていました。<br>その為最新バージョンのインストール工程に加えてuBlock Originのセットアップ工程も必要です。</p>
+    <ol start="0">
+        <li>あらかじめFirefox BetaにStylusとuBlock OriginとTampermonkeyをインストールします。</li>
+        <li>「Releases」から最新のファイルをダウンロードする。</li>
+        <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
+        <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
+        <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
+        <li>Firefox
+            Betaを開いて、右上の点３つ→「アドオン」→「Stylus」→「管理」→「スタイルを新規作成」の順にタップする。(この段階でデスクトップサイトを有効化しておいてください。そうしないと「スタイルに追加」が上手く押せないんですよね)
+        </li>
+        <li>「インポート」をタップして、「Mozilla形式のコードを貼り付ける」というものが出たら、そこに先ほどコピーしたcssをペーストする。</li>
+        <li>「スタイルに追加」をタップして、左上の「保存」をタップする。</li>
+        <li>右上の点３つ→「アドオン」→「uBlock Origin」→「ダッシュボードを開く」をタップ</li>
+        <li>上の「マイフィルター」をタップする。</li>
+        <li><img src=assets/ublock_demo_1.jpg alt="インポート" width=50px>このアイコンをタップする。</li>
+        <li>「ublock_arcytui_v1.x」という名前のtxtファイルを選択する。</li>
+        <li>マイルールが追加されたのを確認したら左上のチェックボタンをタップする。</li>
+        <li><a href=https://greasyfork.org/en/scripts/436115-return-youtube-dislike/code>こちらのリンク</a>からReturn YouTube
+            Dislike(Tampermonkey版)のインストール画面へ行く。</li>
+        <li>「Install this sctipt」をタップする。</li>
+        <li>「インストール」をタップする。</li>
+    </ol>
+    <p>以上で導入は終了です。お疲れさまでした。</p>
+</details>
+
+<details>
+    <summary>
+        <b>uBlock Originを使用しているバージョン(～v1.19)の注意点</b>
+    </summary>
+    <ul>
+        <li>uBlock Originの「フィルターリスト」の以下の項目(主に広告ブロッカー)は必ず無効にしてください。 </li>
+        <li>uBlock filters - Ads</li>
+        <li>AdGuard - Ads</li>
+        <li>AdGuard - Mobile Ads</li>
+        <li>EasyList</li>
+        <li>AdGuard Tracking Protection</li>
+        <li>AdGuard URL Tracking Protection</li>
+        <li>Peter Lowe's Ad and tracking server list</li>
+        <li>jp: AdGuard Japanese</li>
+        <p>これら以外にも広告ブロッカーだと思うものは無効にしておくことを推奨します。なぜなら、YouTubeは広告ブロッカーを使用していると再生をブロックしてくるからです。(モバイルブラウザ版はやったことないのでわからないけど少なくともPCブラウザ版では摘発されました)
+        </p>
+    </ul>
+</details>
