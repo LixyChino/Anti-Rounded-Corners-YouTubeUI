@@ -15,55 +15,74 @@
     <li>uBlock Origin(バージョン1.19まで使用していました。要素のブロック用です。現在は要素ブロックをカスタムCSSに混ぜ混んだ(display:none;を使用)為廃止されました。)</li>
 </ul>
 <h2>✨機能紹介</h2>
+
 <h3>🔳YouTubeの角丸UIを抹消！！</h3>
 <p>このCSSを適用すると、モダンな角丸UIを以前のカクカクしたUIに戻すことが出来ます！！</p>
-<small><small>
-        <p>※バージョン16.10のYouTubeアプリ辺りをイメージして作成しています。</p>
-    </small></small>
-<img src=assets/ytui_back_demo1.png alt="適用前後比較" width=500px>
-<h3>👍高評価ボタンや低評価ボタンを以前のスタイルに近い状態に！！</h3>
-<p>高評価ボタンや低評価ボタンが以前の大きくて押しやすいボタンになります！！</p>
-<small><small>
-        <p>※v1.5から実装しています。</p>
-    </small></small>
-<img src=assets/ytui_back_demo4.png alt="ボタン" width=500px>
-<h3>📺チャンネル登録者数の表記が現行の簡略化されすぎた表記から以前のある程度の簡略化まで変更</h3>
-<p>現行の表記は数字(チャンネルによっては万などの表記もある)のみですが、このCSSを適用すると以前の「チャンネル登録者数○○人」という表記が復活します！！</p>
-<img src=assets/ytui_back_demo2.png alt="登録者数" width=500px>
-<small><small>
-        <p>※登録者数が1万人以上のチャンネルにおいて、登録者数自体が1人単位で見えるようになるものではありません。</p>
-    </small></small>
-<small><small>
-        <p>※v1.3から実装しています。</p>
-    </small></small>
+<h5>
+    ※Android版YouTubeアプリv16.10辺りを基にして作成しています。
+</h5>
+<img src=assets/202612/demo/arcytui_demo1.png alt="適用前後比較" width=500px>
+
+<h3>👍再生画面の評価ボタンやチャンネル情報が以前のスタイルに近い状態に！！</h3>
+<p>
+    高評価ボタンや低評価ボタンが以前の縦型のボタンになります！！<br>
+    また、簡略化されすぎてアイコンのみになっていたチャンネル情報や登録者数の表示も復活します！！
+</p>
+<h5>
+    ※評価ボタンの配置変更はv1.56から実装しています。<br>
+    ※チャンネル情報の配置変更はv1.54から実装しています。<br>
+    ※登録者数が1万人以上のチャンネルにおいて、登録者数自体が1人単位で見えるようになるものではありません。
+</h5>
+<img src=assets/202612/demo/arcytui_demo2.png alt="評価ボタンとチャンネル情報のUI比較" width=500px>
+
 <h3>⚡概要欄に素早くアクセス！！</h3>
-<p>タイトルをタップした後さらにもう1回タップしなきゃいけないのは意味不明！！ということでタイトルをタップしたらその時点で概要欄がすべて見えるように改良しました！！</p>
-<img src=assets/ytui_back_demo3.png alt="概要欄" width=500px>
-<small><small>
-        <p>※v1.5から実装しています。</p>
-    </small></small>
+<p>
+    タイトルをタップした後さらにもう1回タップしなきゃいけないのは意味不明！！ということでタイトルをタップしたらその時点で概要欄がすべて見えるように改良しました！！<br>
+    また、概要欄上側の窮屈な感じの表示の修正や、Geminiの要約機能の非表示機能も搭載しています！！
+</p>
+<img src=assets/202612/demo/arcytui_demo3.png alt="概要欄のUI比較" width=500px>
+<h5>
+    ※素早くアクセスする機能はv1.3から実装しています。<br>
+    ※概要欄ヘッダーの修正機能はv1.55から実装しています。<br>
+    ※Gemini系の項目の非表示機能はv1.48から実装しています。
+</h5>
+<h3>🔠縦長なフォントを無効化！！</h3>
+<p>2026年7月頃～から報告が上がっている縦長なフォント(YouTube Marquee)を無効化し、従来のRobotoに戻せます！！</p>
+<img src=assets/202612/demo/arcytui_demo4.png alt="概要欄でのフォント比較" width=500px>
+<h5>
+    ※v1.55から実装しています。
+</h5>
 <h2>📲導入方法(v1.57～)</h2>
 <ol start="0">
-    <li>あらかじめFirefox BetaまたはFirefox Nightlyに<a href="https://addons.mozilla.org/ja/firefox/addon/styl-us/">Stylus</a>と<a
-            href="https://addons.mozilla.org/ja/firefox/addon/tampermonkey/">Tampermonkey</a>をインストールします。<br>また、YouTubeアプリの「対応するリンクを開く」設定を無効化してください。
+    <li>
+        あらかじめ使用するブラウザに<a href="https://addons.mozilla.org/ja/firefox/addon/styl-us/">Stylus</a>と<a
+            href="https://addons.mozilla.org/ja/firefox/addon/tampermonkey/">Tampermonkey</a>をインストールします。<br>
+        また、YouTubeアプリの「対応するリンクを開く」設定を無効化してください。
+        <h5>※リンク先はFirefox Add-onsです。</h5>
     </li>
     <li><a
             href="https://userstyles.world/style/21139/anti-rounded-corners-youtubeui">こちら</a>からUserStyles.worldのAryYTUIのページに飛ぶ。
     </li>
     <li>リンク先に飛ぶとこのようなページが表示されます。</li>
-    <img src="assets/ytui_update1_v1.1.png" alt="更新" width=500px>
-    <li>右下の「Install」をクリックします。</li>
-    <img src="assets/ytui_update2.png" alt="更新" width=500px>
+    <img src="assets/202612/install/arcytui_install_1.png" alt="UserStyles.worldにあるArcYTUIのページ" width=500px>
+    <li>左下の「Install」をクリックします。</li>
+    <img src="assets/202612/install/arcytui_install_2.png" alt="左下のinstallを強調している画像" width=500px>
     <li>クリックするとこのようにStylusが起動します。</li>
-    <img src="assets/ytui_update3.png" alt="更新" width=500px>
+    <img src="assets/202612/install/arcytui_install_3.png" alt="Stylusが立ち上がった画面" width=500px>
     <li>左上の「インストール」をクリックします。</li>
-    <img src="assets/ytui_update4.png" alt="更新" width=500px>
-    <p>「スタイルがインストー­ルされています」と表示されれば完了です。お疲れさまでした。</p>
-    <img src="assets/ytui_update5.png" alt="更新" width=500px>
-    <li>「<a href="https://github.com/LixyChino/Anti-Rounded-Corners-YouTubeUI/releases">Releases</a>」から最新のリリースを確認する。
+    <img src="assets/202612/install/arcytui_install_4.png" alt="左上のinstallを強調している画像" width=500px>
+    <p>「スタイルがインストー­ルされています」と表示されればカスタムCSSの導入は完了です。</p>
+    <img src="assets/202612/install/arcytui_install_5.png" alt="カスタムCSSのインストールが完了した画面" width=500px>
+    <li>
+        「<a href="https://github.com/LixyChino/Anti-Rounded-Corners-YouTubeUI/releases">Releases</a>」から最新のリリースを確認する。
     </li>
-    <li>最新のリリースの「Assets」の中にある「ArcYTUI.Loader-x.x.user.js」をTampermonkeyにインストールする。</li>
-    <li>「インストール」をタップする。</li>
+    <img src="assets/202612/install/arcytui_install_6.png" alt="Assets内のArcYTUI Loaderを強調している画像" width=500px>
+    <li>最新のリリースの「Assets」の中にある「ArcYTUI.Loader-x.x.user.js」をタップします。</li>
+    <li>タップすると以下のような画面が表示されます。</li>
+    <img src="assets/202612/install/arcytui_install_7.png" alt="Tampermonkeyのスクリプトインストール確認画面" width=500px>
+    <li>左下にある「インストール」をタップする。</li>
+    <img src="assets/202612/install/arcytui_install_8.png" alt="左下にあるインストールを強調している画像" width=500px>
+    <li>インストールが完了しても特に完了画面は表示されませんが、インストール画面が閉じればArcYTUI Loaderの導入は完了です。</li>
 </ol>
 <p>以上で導入は終了です。お疲れさまでした。</p>
 <h2>🎯あると便利なWebアプリ版</h2>
@@ -158,13 +177,15 @@
                 <p>低評価数の取得</p>
             </td>
             <td>
-                <a href="https://returnyoutubedislike.com" class="text-underline font-size-sm" target="_blank">Return YouTube Dislike(API)</a>
+                <a href="https://returnyoutubedislike.com" class="text-underline font-size-sm" target="_blank">Return
+                    YouTube Dislike(API)</a>
             </td>
             <td>
                 Anarios & JRWR
             </td>
             <td>
-                <a href="https://www.returnyoutubedislike.com/" target="_blank" rel="noopener noreferrer">Return YouTube Dislike</a>
+                <a href="https://www.returnyoutubedislike.com/" target="_blank" rel="noopener noreferrer">Return YouTube
+                    Dislike</a>
             </td>
         </tr>
     </tbody>
