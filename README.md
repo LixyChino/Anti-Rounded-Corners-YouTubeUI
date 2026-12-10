@@ -153,27 +153,49 @@
 <img src=assets/ytui_autoupdate_1.jpg width=500px>
 <p>自動更新を無効化するには、Stylusの管理画面のスタイル一覧→「Anti Rounded Corners YouTubeUI」→「スタイル設定」→「更新をチェック」のチェックを外してください。</p>
 <img src=assets/ytui_autoupdate_2.jpg width=500px>
-<h2>手動での更新方法(非推奨)</h2>
-<p>古いバージョンを利用したい場合や、その他何らかの理由などで、ZIPファイル内のCSSファイルから直接導入/更新をする場合は、以下の方法をご利用ください。</p>
-<ol>
-    <li>「Releases」から最新のファイルをダウンロードする。</li>
-    <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
-    <li>解凍したら「uBlock」フォルダと「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルができます。</li>
-    <li>「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
-    <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti Rounded Corners
-        YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
-    <li>「インポート」をタップします。</li>
-    <img src=assets/css_apply_1.jpg width=500px>
-    <li>するとこのような入力画面が表示されます。ここに先ほどコピーしたCSSファイルの内容を貼り付けてください。</li>
-    <img src=assets/css_apply_2.jpg width=500px>
-    <li>完了したら「スタイルを上書き」をタップしてください。</li>
-    <img src=assets/css_apply_3.jpg width=500px>
-    <li>最後に「保存」をタップして完了です！！</li>
-    <img src=assets/css_apply_4.jpg width=500px>
-    <li>新規導入の場合は、「導入方法」の8番以降の手順も行ってください。</li>
-</ol>
-<h3>Tampermonkeyのスクリプト</h3>
-<p>各ReleasesのAssetsの中にある.jsファイルをタップすると、自動的にTampermonkeyが開きます。<br>更新するか聞かれるので「更新」を押してください。<br>これでスクリプトの更新は完了です。</p>
+<p>
+    Tampermonkeyのスクリプトは、「設定」→「ArcYTUIの設定」→「スクリプト」の中のバージョンの部分の表示が「最新（v0.x）」となっている場合、アップデートが配信された際に自動で更新されます。<br>
+    自動更新を無効化したい場合は、このバージョンの部分を「最新（v0.x）」と書かれていないものにすれば自動更新を無効化できます。
+</p>
+
+<details>
+    <summary><b>手動での更新方法(非推奨)</b></summary>
+    <p>古いバージョンを利用したい場合や、その他何らかの理由などで、ZIPファイル内のCSSファイルから直接導入/更新をする場合は、以下の方法をご利用ください。</p>
+    <ol>
+        <li>「Releases」から最新のファイルをダウンロードする。</li>
+        <li>ファイルエディターからでもなんでもいいのでダウンロードしたzipファイルを解凍する。</li>
+        <li>
+            解凍したら、「Anti Rounded Corners YouTubeUI_v1.x.txt」というtxtファイルと、<br>
+            「ArcYTUI Loader-1.x.user.js」(v1.57～)、<br>
+            「ArcYTUI_〇-0.x.user.js」(v1.35～)、<br>
+            「Enable viewport in YouTube Studio_0.1.user.js」(v1.33,v1,34)、<br>
+            「uBlock」フォルダ(v1.19以前)ができます。
+        </li>
+        <li>
+            「Anti Rounded Corners YouTubeUI_v1.x」というtxtファイルの中にcssが入っているので、内容をすべて選択し、クリップボードにコピーする。</li>
+        <li>Firefox Betaを開いて、「Stylus」→ 右上の点３つ→「アドオン」→「Stylus」→「管理」→Anti Rounded Corners
+            YouTubeUIを記載したスタイルの名前をタップします(この段階でデスクトップサイトを有効化しておいてください。)。</li>
+        <li>「インポート」をタップします。</li>
+        <img src=assets/css_apply_1.jpg width=500px>
+        <li>するとこのような入力画面が表示されます。ここに先ほどコピーしたCSSファイルの内容を貼り付けてください。</li>
+        <img src=assets/css_apply_2.jpg width=500px>
+        <li>完了したら「スタイルを上書き」をタップしてください。</li>
+        <img src=assets/css_apply_3.jpg width=500px>
+        <li>最後に「保存」をタップして完了です！！</li>
+        <img src=assets/css_apply_4.jpg width=500px>
+        <li>
+            新規導入の場合は、「<a href="#導入方法v157">導入方法</a>」の7番以降の手順も行ってください。<br>
+            (v1.57以降を手動インストールする場合です。v1.20～v1.56は「導入方法(v1.32～v1.56)」の6番以降の手順、<br>
+            v1.19以前のバージョンは「バージョン1.19以前の導入方法」の8番以降の手順を行ってください。)
+        </li>
+    </ol>
+    <h3>Tampermonkeyのスクリプト</h3>
+    <p>
+        各ReleasesのAssetsの中にある.jsファイルをタップすると、自動的にTampermonkeyが開きます。
+        <br>更新するか聞かれるので「更新」を押してください。
+        <br>これでスクリプトの更新は完了です。
+    </p>
+</details>
 <h2>⚠Anti Rounded Corners YouTubeUIの注意点</h2>
 <ul>
     <li>通知バーはモバイルブラウザ版YouTubeの仕様上見ることが出来ません。</li>
